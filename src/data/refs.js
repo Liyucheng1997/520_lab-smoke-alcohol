@@ -1,0 +1,18 @@
+export const REFS = [
+  ['世界卫生组织：烟草事实清单；全球烟草相关肺病死亡报告（7000 多种化学物质，69 种已知致癌）', 'https://www.who.int/news/item/29-05-2019-who-highlights-huge-scale-of-tobacco-related-lung-disease-deaths'],
+  ['Stanley 等，Thorax 1986：吸烟者鼻黏膜清除时间 20.8 分钟，不吸烟者 11.1 分钟；纤毛缩短见 Leopold 等，PLoS One 2009', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2790614/'],
+  ['StatPearls：一氧化碳与血红蛋白的亲和力约为氧的 200–250 倍，常氧下半衰期约 4–5 小时', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8617968'],
+  ['Brody 等，Arch Gen Psychiatry 2006：1–2 口烟即占据约 50% 的 α4β2 烟碱受体', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2773659'],
+  ['吸一支烟后冠状动脉的急性收缩（8 名受试者，1993）', 'https://pubmed.ncbi.nlm.nih.gov/8354792/'],
+  ['Alexandrov 等，Science 2016：每天一包，每个肺细胞每年约增加 150 个突变', 'https://pubmed.ncbi.nlm.nih.gov/27811275/'],
+  ['Jackson、Jarvis、West，Addiction 2024：每支烟平均约损失 20 分钟寿命（男性约 17 分钟，女性约 22 分钟）', 'https://discovery.ucl.ac.uk/id/eprint/10203237'],
+  ['Helander、Fändriks，2014：消化道黏膜面积重新测算，小肠约 30 平方米', 'https://pubmed.ncbi.nlm.nih.gov/24694282/'],
+  ['Cederbaum，酒精代谢综述：70 公斤体重平均约 7 克/小时', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3484320/'],
+  ['Brooks 等，PLoS Medicine 2009：约 36% 的东亚人因 ALDH2 缺陷出现酒后脸红', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2659709'],
+  ['Daviet 等，Nature Communications 2022：36,678 人，饮酒量与脑容量', 'https://www.nature.com/articles/s41467-022-28735-5'],
+  ['世界卫生组织：没有安全的饮酒量，风险从第一滴开始；酒精与至少七种癌症', 'https://www.who.int/europe/news-room/fact-sheets/item/alcohol-and-cancer'],
+  ['Garaycoechea 等，Nature 2018：乙醛造成 DNA 双链断裂与染色体重排（小鼠实验）', 'https://pubmed.ncbi.nlm.nih.gov/29323295'],
+  ['美国疾控中心：戒烟后的身体变化时间表', 'https://www.cdc.gov/tobacco/about/benefits-of-quitting.html'],
+  ['Yoshida 等，Nature 2020：戒烟者支气管里，接近正常的细胞约为现吸烟者的 4 倍', 'https://pubmed.ncbi.nlm.nih.gov/31996850/'],
+  ['O’Shea 等，AASLD 指南 2010：每天超过 60 克酒精者约 90% 出现脂肪肝；StatPearls：酒精性肝病', 'https://www.ncbi.nlm.nih.gov/books/NBK546632/'],
+]

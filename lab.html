@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>lab</title><style>html,body{margin:0;background:#000;overflow:hidden}canvas{width:100vw;height:100vh;display:block}</style><canvas id="c"></canvas>
+<script type="module">
+import { Engine } from '/src/core/engine.js'
+const e = window.e = new Engine(document.getElementById('c'))
+window.load = async (name, fn, ...a) => { const m = await import(`/src/sets/${name}.js`); return window[name] = await m[fn](e.r, ...a) }
+window.cam = (s, p, q, fov) => { s.camera.position.set(...p); s.camera.lookAt(...q); if (fov) s.camera.fov = fov }
+window.shot = (s, t = 0) => { e.time = t; e.frame(s); return e.r.info.render.triangles }
+window.ready = true
+</script>
